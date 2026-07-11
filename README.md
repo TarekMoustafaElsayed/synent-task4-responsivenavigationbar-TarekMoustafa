@@ -6,7 +6,9 @@ The navigation adapts seamlessly across different screen sizes, providing a desk
 
 ## 📌 Project Preview
 
-![Responsive Navigation Bar](assets/preview.png)
+![Responsive Navigation Bar](assets/screenshotone.png)
+![Responsive Navigation Bar](assets/screenshottwo.png)
+
 
 ## ✨ Features
 
@@ -104,10 +106,11 @@ I practiced implementing CSS transitions, animations, media queries, overlay eff
 
 ## 🔗 Live Demo
 
+https://tarekmoustafaelsayed.github.io/synent-task4-responsivenavigationbar-TarekMoustafa/
 
 ## 👨‍💻 Author
 
 **Tarek Moustafa Elsayed**
 
-- GitHub: [TarekMoustafaElsayed]([https://github.com/TarekMoustafaElsayed](https://github.com/TarekMoustafaElsayed))
-- LinkedIn: [Tarek Moustafa Elsayed]([https://www.linkedin.com/](https://www.linkedin.com/in/tarek-moustafa-a29522329/))
+- GitHub: [TarekMoustafaElsayed](https://github.com/TarekMoustafaElsayed)
+- LinkedIn: [Tarek Moustafa Elsayed](https://www.linkedin.com/in/tarek-moustafa-a29522329/)
